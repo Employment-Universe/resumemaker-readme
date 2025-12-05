@@ -1,2 +1,2 @@
-# resumemaker-readme
+# Resumemaker
 ResumeMaker Release Notes
